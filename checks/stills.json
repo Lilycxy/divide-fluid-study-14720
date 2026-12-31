@@ -1,0 +1,72 @@
+{
+  "01-Flow.png": {
+    "frame": 72,
+    "camera": "Look | Complete",
+    "separator_mm": 0.0,
+    "resolution": [
+      1440,
+      1200
+    ],
+    "samples": 16,
+    "sha256": "1d9c98e96fe2a1878e3cf4e261b3d367653128bde59630b92eea1320bcd49c8d",
+    "liquid_vertex_count": 36070,
+    "engine": "Cycles",
+    "original": true
+  },
+  "02-Reservoir.png": {
+    "frame": 27,
+    "camera": "Look | Loading",
+    "separator_mm": 0.0,
+    "resolution": [
+      1440,
+      1200
+    ],
+    "samples": 16,
+    "sha256": "aa81fcd2beaadc34b624265e8e99537191e8abcfb2b32a19ead7c841213b1253",
+    "liquid_vertex_count": 6918,
+    "engine": "Cycles",
+    "original": true
+  },
+  "03-Edge.png": {
+    "frame": 71,
+    "camera": "Look | Divider",
+    "separator_mm": 0.0,
+    "resolution": [
+      1440,
+      1200
+    ],
+    "samples": 16,
+    "sha256": "5b2ada430ec3baf3795e177c7cdf6336761a9c021f3281f1699d703b7cd37ae5",
+    "liquid_vertex_count": 35172,
+    "engine": "Cycles",
+    "original": true
+  },
+  "04-Tanks.png": {
+    "frame": 132,
+    "camera": "Look | Readout",
+    "separator_mm": 0.0,
+    "resolution": [
+      1440,
+      1200
+    ],
+    "samples": 16,
+    "sha256": "3c5e8fdfa8d9c1014a95f86fc79af80e6776d6f0849179543364775113d0085b",
+    "liquid_vertex_count": 19660,
+    "engine": "Cycles",
+    "original": true
+  },
+  "05-Shift.png": {
+    "frame": 132,
+    "camera": "Look | Readout",
+    "separator_mm": -85.0,
+    "resolution": [
+      1440,
+      1200
+    ],
+    "samples": 16,
+    "sha256": "93d61ff3083b1c301170c635e72d98aeeb86652d91b3335747021784bec34b4a",
+    "liquid_vertex_count": 21358,
+    "engine": "Cycles",
+    "original": false
+  }
+}
